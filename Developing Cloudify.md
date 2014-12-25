@@ -1,4 +1,4 @@
-![Logo](https://raw.githubusercontent.com/cloudify-cosmo/getcloudify.org/master/img/logo.png)
+![Logo](https://raw.githubusercontent.com/cloudify-cosmo/getcloudify.org/master/img/CloudifyBanner2.png)
 
 # Welcome, developer!
 
