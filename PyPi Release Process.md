@@ -1,5 +1,3 @@
-# PyPi release process
-
 This document describes Cloudify packages release process to PyPi.
 And information about how to add additional repositories to the process.
 

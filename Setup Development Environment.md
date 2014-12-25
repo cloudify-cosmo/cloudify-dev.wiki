@@ -1,6 +1,3 @@
-Setup and Maintain your environment: Step by Step Walk-through
-==============================================================
-
 # Setup
 
 ## Step 1: Installing pip
