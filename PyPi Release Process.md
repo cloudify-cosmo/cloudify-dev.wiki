@@ -9,7 +9,7 @@ The process is based on Travis CI [Deploy Mechanism](http://docs.travis-ci.com/u
 This allows us to deploy packages to a public PyPi repository very easily.
 The deployment only takes place if the unit test passed successfully, and certain conditions were met.
 
-![](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/images/guides/pypi-release/pypi_flow.png)
+![PyPi Flow](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/images/guides/pypi-release/pypi_flow.png)
 
 ### Trigger
 

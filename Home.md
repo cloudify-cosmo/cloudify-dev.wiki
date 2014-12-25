@@ -45,7 +45,7 @@ Cloudify is a complex system that consists of many parts and as such, several re
 
 All of these repositories are not independent from one another, this diagram describes the inter-dependencies:
 
-![Repo dependencies](cloudify_repos.png)
+![Repo dependencies](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/images/cloudify_repos.png)
 
 **Note: These are just the main repositories, there are many more located at the [Cloudify Cosmo](https://github.com/cloudify-cosmo/) organization. <br>
 All of the mentioned from here on out applies to all cloudify repositories**
