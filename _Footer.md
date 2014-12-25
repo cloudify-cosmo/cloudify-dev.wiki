@@ -1,1 +1,1 @@
-asdlkjasd
+Contact us at [Cloudify Developers Group](https://groups.google.com/forum/#!forum/cloudify-developers)
