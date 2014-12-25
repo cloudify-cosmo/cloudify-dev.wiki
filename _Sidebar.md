@@ -1,5 +1,5 @@
 * [[Home]] 
 
 * Guides
-  * [[Setup Development Environment]]
-  * [[PyPi Release Process]]
+ * [[Setup Development Environment]]
+ * [[PyPi Release Process]]
