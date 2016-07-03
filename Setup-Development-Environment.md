@@ -179,36 +179,36 @@ This section only refers to [Intellij IDE](https://www.jetbrains.com/idea/), whi
 The first thing you need to do is install the [Intellij Python Plugin](https://plugins.jetbrains.com/plugin/?idea&pluginId=631), you can install it directly from Intellij.
 Once the plugin installation finishes, create a new empty project and give it a name (maybe cloudify-cosmo?)
 
-![Empty Project](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/images/guides/dev-environment/empty_project.png)
+![Empty Project](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/guides/dev-environment/images/empty_project.png)
 
 Lets setup your project to work with the virtualenv we created
 
 Go to File --> Project Structure. On the left hand pane, click **SDKs** under the **Platform Settings** section.<br>
 Now add the virtualenv as an additional Python SDK, as seen in the images: <br><br>
-![Python SDK 1](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/images/guides/dev-environment/python_sdk1.png) <br><br>
-![Python SDK 2](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/images/guides/dev-environment/python_sdk2.png) <br><br>
-![Python SDK 3](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/images/guides/dev-environment/python_sdk3.png) <br><br>
+![Python SDK 1](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/guides/dev-environment/images/python_sdk1.png) <br><br>
+![Python SDK 2](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/guides/dev-environment/images/python_sdk2.png) <br><br>
+![Python SDK 3](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/guides/dev-environment/images/python_sdk3.png) <br><br>
 
 Once you apply and the process is finished, you should see your new SDK on the list. Now lets make this SDK the default project SDK: <br>
 Go to File --> Project Structure. On the left hand pane, click **Project** under the **Project Settings** section.<br>
 
-![Project SDK](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/images/guides/dev-environment/project_sdk.png)
+![Project SDK](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/guides/dev-environment/images/project_sdk.png)
 
 Apply the changes. <br><br>
 Next up is to import the code. In intellij, each source code project is called a **module**, and a collection of *modules** is called a project (Yeah, go figure...).
 So what we want to do is to import all our **modules**. For example, lets import the *cloudify-cli* module: <br>
 
-![Import 1](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/images/guides/dev-environment/import1.png) <br><br>
-![Import 2](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/images/guides/dev-environment/import2.png) <br><br>
-![Import 3](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/images/guides/dev-environment/import3.png) <br><br>
-![Import 4](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/images/guides/dev-environment/import4.png) <br><br>
-![Import 5](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/images/guides/dev-environment/import5.png) <br><br>
+![Import 1](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/guides/dev-environment/images/import1.png) <br><br>
+![Import 2](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/guides/dev-environment/images/import2.png) <br><br>
+![Import 3](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/guides/dev-environment/images/import3.png) <br><br>
+![Import 4](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/guides/dev-environment/images/import4.png) <br><br>
+![Import 5](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/guides/dev-environment/images/import5.png) <br><br>
 
 Repeat the exact same process for every module.
 
 Your Intellij project should now look like this: <br>
 
-![Imported Modules](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/images/guides/dev-environment/imported_modules.png)
+![Imported Modules](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/guides/dev-environment/images/imported_modules.png)
 
 We want to be able to run tests directly from intellij, and not having to execute a command line. To do so properly, we need to configure the default test runner intellij will use.
 Like we mentioned (twice), we use *nose* to run tests, intellij actually has built-in support for it, we just have to tell it that's what we want.
@@ -216,7 +216,7 @@ The annoying part though, is that we have to do it for every **module** separate
 
 Go to File --> Settings and search for *Python Integrated Tools*.
 
-![Nose Runner](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/images/guides/dev-environment/nose_runner.png)
+![Nose Runner](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/guides/dev-environment/images/nose_runner.png)
 
 Do this for all modules and apply the change. <br>
 Now lets make sure this worked, to do that we will try to run some unit tests from the *cloudify-cli* **module**. <br>
@@ -225,11 +225,11 @@ Notice it should should give you the option to run tests in this file using *Nos
 
 If you don't see the option to run the test using *Nosetests*, try restarting IntelliJ.
 
-![Test Blueprints](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/images/guides/dev-environment/test_blueprints.png)
+![Test Blueprints](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/guides/dev-environment/images/test_blueprints.png)
 
 The execution will be very quick, if you see something like this, your done! :)
 
-![Success Nose](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/images/guides/dev-environment/success_nose.png)
+![Success Nose](https://raw.githubusercontent.com/cloudify-cosmo/cloudify-dev/master/guides/dev-environment/images/success_nose.png)
 
 # Maintain
 
