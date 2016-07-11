@@ -65,7 +65,7 @@ import pydevd
 pydevd.settrace('<host_ip>', port=<debug_port>, stdoutToServer=True, stderrToServer=True)
 ```
 
-    Where `<debug_port` is the port you've entered into the configuration in your IDE, and `<host_ip>` is the local IP of your `host` machine.
+    Where `<debug_port>` is the port you've entered into the configuration in your IDE, and `<host_ip>` is the local IP of your `host` machine.
 
 1. Restart the relevant cloudify service (e.g. `sudo systemctl restart cloudify-mgmtworker`).
 
